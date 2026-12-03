@@ -22,6 +22,7 @@ I care about one thing in AI systems: **making them fail loudly instead of quiet
 |---|---|---|
 | [daily-intel-pipeline](https://github.com/solataloc/daily-intel-pipeline) | Deduplication core for a daily industry-intelligence feed | Four dedup rules, two guard rails (date-token and entity conflict), trust-tiered survivor selection, and a merge that keeps every source |
 | [people-flow-board](https://github.com/solataloc/people-flow-board) | Single-page board for headcount, leadership changes and hiring signals | Confirmed and derived figures are kept strictly apart; a test fails if the two calibrations of the same metric ever get reconciled |
+| [public-intel-dashboard](https://github.com/solataloc/public-intel-dashboard) | Two single-page intelligence dashboards on listed medical-aesthetics device makers (InMode / Alma) | Every figure resolves to an SEC or HKEX filing; confirmed and inferred never share a visual treatment. Ten data-contract assertions fail the build when provenance, a formula or a unique id goes missing |
 
 **Agent applications and prototypes**
 
@@ -32,7 +33,9 @@ I care about one thing in AI systems: **making them fail loudly instead of quiet
 | [clinic-workbench](https://github.com/solataloc/clinic-workbench) | Single-file, three-role clinic workbench prototype | Sliced sources assembled by a build script that enforces a structural gate. **Prototype**: all data is mock, no model is connected |
 | [rag-research-agent](https://github.com/solataloc/rag-research-agent) | Document Q&A over RAG (ChromaDB + sentence-transformers) | Where I learned chunking, embedding and retrieval. **Learning project** -- small and imperfect, kept as a record of the learning path |
 
-> **Repository status:** every repository above except `rag-research-agent` is a clean-room rebuild or a sanitised extract: credentials removed, real business data, third-party personal data and company identifiers excluded, figures replaced with synthetic ones. Where a repo is a prototype rather than a working system, its README says so.
+> **Repository status:** every repository above except `rag-research-agent` and `public-intel-dashboard` is a clean-room rebuild or a sanitised extract: credentials removed, real business data, third-party personal data and company identifiers excluded, figures replaced with synthetic ones. Where a repo is a prototype rather than a working system, its README says so.
+>
+> `public-intel-dashboard` goes the other way on purpose. Its subjects are public companies and its contents are regulatory filings, so the real names stay: renaming the company would not sanitise the data, it would fabricate a regulatory record. What it does exclude is everything that was never public in the first place -- no internal analysis, no contact details, no non-disclosed figures.
 >
 > Product prototypes and design docs are documented rather than published as code:
 > [medical-aesthetics workbench prototype](projects_workbench-prototype.md) — a three-role
