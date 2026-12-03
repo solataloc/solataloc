@@ -1,0 +1,54 @@
+# credentials -- never commit these
+.env
+.env.local
+*.key
+*.pem
+secrets*.json
+
+# OS / editor junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# ---- certificates & keys (never commit) ----
+*.pem
+*.key
+*.pfx
+*.p12
+*.crt
+*.cer
+*.der
+*.jks
+*.keystore
+*.ppk
+*.asc
+*.gpg
+*.kdbx
+
+# ---- credential stores ----
+credentials.json
+service-account.json
+.npmrc
+.pypirc
+.netrc
+secrets*.json
+master.key
+
+# NOTE: .env.example IS committed on purpose -- it is the documented template
+# with every secret left empty. Only the real .env is ignored.
+
+# ---- local environment / IDE ----
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+.DS_Store
+
+# ---- private keys (explicit names, glob alone would miss them) ----
+id_rsa
+id_dsa
+id_ecdsa
+id_ed25519
+*.pub# public halves are harmless, keep them out too
